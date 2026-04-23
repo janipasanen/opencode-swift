@@ -4,7 +4,7 @@ This file is the running implementation backlog for the Swift rewrite.
 Update task statuses as work starts, lands, and gets committed.
 
 ## Current Focus
-- [ ] Terminal shell and screen management
+- [>] Terminal shell and screen management
 
 ## Backlog
 - [ ] Prompt editor with history and basic autocomplete
