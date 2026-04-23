@@ -207,6 +207,12 @@ Expected developer workflow:
 
 If native dependencies are added, document how they are built on Catalina.
 
+## Development Workflow
+- Work in small, reviewable implementation tasks.
+- For each task, add or update tests, run the relevant test suite, and fix failures before moving on.
+- Commit completed tasks before starting the next one.
+- Keep a running implementation backlog in `docs/implementation-tasks.md` and update it whenever scope changes or a task is completed.
+
 ## Non-Goals For The First Pass
 - No full desktop app
 - No SwiftUI rewrite

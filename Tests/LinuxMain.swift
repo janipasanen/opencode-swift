@@ -3,5 +3,5 @@ import XCTest
 import opencode_swiftTests
 
 var tests = [XCTestCaseEntry]()
-tests += opencode_swiftTests.allTests()
+tests += ImplementationTaskBoardTests.allTests()
 XCTMain(tests)
